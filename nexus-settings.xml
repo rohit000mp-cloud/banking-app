@@ -1,3 +1,4 @@
+
 <settings>
     <servers>
         <server>
@@ -11,6 +12,12 @@
             <username>${env.NEXUS_USERNAME}</username>
             <password>${env.NEXUS_PASSWORD}</password>
         </server>
+
+        <server>
+            <id>nexus-snapshot</id>
+            <username>${env.NEXUS_USERNAME}</username>
+            <password>${env.NEXUS_PASSWORD}</password>
+        </server>
     </servers>
 
     <mirrors>
@@ -21,3 +28,4 @@
         </mirror>
     </mirrors>
 </settings>
+
